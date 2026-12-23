@@ -80,8 +80,8 @@ Django dashboard for file analysis with asynchronous processing and real-time up
 
 ## GitHub Stats
 
-![JavierDvlpr's GitHub Stats](https://github-readme-stats.vercel.app/api?username=JavierDvlpr&show_icons=true&hide_border=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JavierDvlpr&layout=compact&hide_border=true&theme=default)
+![JavierDvlpr's GitHub Stats](./profile/stats.svg)
+![Top Languages](./profile/top-langs.svg)
 
 ---
 
